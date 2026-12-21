@@ -16,7 +16,7 @@
 - アダプタ：[`v9938/MSXPLAYer_GameAdapter`](https://github.com/v9938/MSXPLAYer_GameAdapter) の `bb58f7b`
   （ファーム 260927）
   - `com_command.md`（シリアルコマンドの仕様書）、`FIRMWARE/main.c`・`FIRMWARE/slot_bus_*.c`（実装）
-- 兄弟：`mgadump` の `7734878` の `doc/porting-notes.md`（MGA を PC から操作するときの知見）と
+- 兄弟：`mgadump` の `b86e066` の `doc/porting-notes.md`（MGA を PC から操作するときの知見）と
   `doc/firmware-compat.md`
 
 以下で「asm」は `tool/y8960upd.asm`、「main.c」は `FIRMWARE/main.c` を指す。
